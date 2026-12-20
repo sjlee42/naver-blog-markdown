@@ -26,7 +26,7 @@
 ## 설치
 
 ```bash
-git clone https://github.com/<OWNER>/naver-blog-markdown.git ~/.claude/skills/naver-blog-markdown
+git clone https://github.com/sjlee42/naver-blog-markdown.git ~/.claude/skills/naver-blog-markdown
 ```
 
 ## 사용
